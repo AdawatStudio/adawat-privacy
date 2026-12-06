@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adawat Vault: Privacy Policy</title>
+<meta name="description" content="Privacy policy of Adawat Vault (الخزنة), a private encrypted vault app. English and Arabic.">
+<style>
+  :root { --bg:#f2f2f7; --card:#ffffff; --text:#1c1c1e; --muted:#6c6c70; --accent:#0a60d6; --line:#d8d8de; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#000000; --card:#1c1c1e; --text:#f2f2f7; --muted:#a1a1a6; --accent:#6cb0ff; --line:#38383a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:17px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  .lang { display:flex; gap:12px; justify-content:center; margin: 8px 0 20px; }
+  .lang a { padding:8px 18px; border:1px solid var(--line); border-radius:999px;
+            color:var(--accent); text-decoration:none; background:var(--card); font-weight:600; }
+  section { background:var(--card); border-radius:20px; padding: 8px 24px 28px; margin-bottom: 28px; }
+  h1 { font-size: 28px; line-height:1.25; margin: 24px 0 4px; }
+  h2 { font-size: 20px; margin: 28px 0 6px; }
+  p, li { margin: 8px 0; }
+  ul { padding-inline-start: 22px; }
+  a { color: var(--accent); }
+  code { background: var(--bg); padding: 1px 6px; border-radius: 6px; font-size: 0.92em; }
+  [dir=rtl] { font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="lang" aria-label="Language">
+    <a href="#en">English</a>
+    <a href="#ar">العربية</a>
+  </nav>
+
+  <section id="en" lang="en" dir="ltr">
+    <h1>Privacy Policy — Adawat Vault</h1>
+<p><strong>Effective date:</strong> 07/12/2026 · <strong>Developer:</strong> Adawat Studio · <strong>Contact:</strong> <a href="mailto:amertaani@yahoo.com">amertaani@yahoo.com</a></p>
+<p>Adawat Vault ("the app") is a private vault for notes, photos, videos and files. This policy explains what the app does with your information. The short version: <strong>we do not collect your information.</strong> Your vault stays on your phone.</p>
+<h2>1. What we collect</h2>
+<p>Nothing. The app has no accounts, no servers, no analytics, no crash-reporting and no advertising. We cannot see your password, your recovery key, or anything you store.</p>
+<h2>2. What the app stores on your phone</h2>
+<ul><li>The notes, photos, videos and files you add, <strong>encrypted</strong> with keys derived from your password (Argon2id key derivation, XChaCha20-Poly1305 and SQLCipher AES-256).</li></ul>
+<ul><li>A small record that lets your password unlock the vault. It is kept in your phone's secure storage (Android Keystore).</li></ul>
+<ul><li>Your display settings (theme, language) and security settings (for example the optional "erase after wrong passwords" setting). A few harmless preferences are kept too: whether you have seen the intro, the date of your last backup, and how far you watched each video (a time only, never any content).</li></ul>
+<ul><li>Items you delete are kept, still encrypted, in "Recently deleted" for 30 days so you can restore them, then destroyed for good.  All of this stays on your phone. It is excluded from Android cloud backups and device-to-device transfers by design.  If you forget your password and have no recovery key, <strong>your data cannot be recovered</strong>. We have no way to reset it. </li></ul>
+<h2>3. Permissions</h2>
+<ul><li><strong>Camera and photo/file access:</strong> the app does not hold camera or storage permission. You choose items with the Android photo picker and file picker, or capture with the system camera app. Items you import are encrypted and the temporary copy is erased.</li></ul>
+<ul><li><strong>Biometrics (optional):</strong> if you turn on fingerprint/face unlock, Android performs the check. The app never receives or stores your fingerprint or face data.</li></ul>
+<ul><li><strong>Internet permission:</strong> Android requires it for the app to open a socket <strong>on your phone only</strong> (127.0.0.1) that plays your own videos inside the app. The app does not connect to any server on the internet. (Only Google Play, through its billing library, is contacted for the purchase.) </li></ul>
+<h2>4. Information you choose to send out</h2>
+<ul><li><strong>Export backup:</strong> creates an encrypted file protected by a password you choose and hands it to the app you pick in the Android share sheet (for example Drive or Files). We do not receive it. Keep that password safe: without it the backup cannot be opened.</li></ul>
+<ul><li><strong>Save to this phone:</strong> if you choose it, the app writes a readable copy of the item to your phone's Gallery (photos, videos) or Downloads (files, notes), in a folder called "Adawat Vault". It is then outside the vault: other apps can see it, and services such as Google Photos may back it up. The app warns you before saving.</li></ul>
+<ul><li><strong>Send a copy:</strong> creates a readable temporary copy for the app you pick. Photos have location and camera details removed. That other app may keep or upload what it receives, under its own privacy policy; the vault can no longer protect it. The temporary copy on your phone is deleted when the vault locks. </li></ul>
+<h2>5. Free trial and purchase</h2>
+<p>The app is free for 14 days, then a one-time purchase unlocks adding new items (the vault stays readable and exportable either way). The purchase is made through <strong>Google Play</strong>, under Google's terms and privacy policy. We do not receive your payment details or identity. The app stores on your phone only the date the trial began and whether the purchase was made, and asks Google Play to confirm the purchase when you are online.</p>
+<h2>6. Sharing with third parties</h2>
+<p>None. We do not sell, rent or share information because we do not have any.</p>
+<h2>7. Children</h2>
+<p>The app is not designed for children under 13 (or the minimum age in your country).</p>
+<h2>8. Deleting your data</h2>
+<p>Everything is on your phone. Delete items inside the app, use the erase option in Settings, or uninstall the app. There is nothing to delete on our side.</p>
+<h2>9. Changes to this policy</h2>
+<p>If the app's behaviour changes, we will update this page and the effective date above.</p>
+<h2>10. Contact</h2>
+<p>Questions: <a href="mailto:amertaani@yahoo.com">amertaani@yahoo.com</a></p>
+  </section>
+
+  <section id="ar" lang="ar" dir="rtl">
+    <h1>سياسة الخصوصية — الخزنة (Adawat Vault)</h1>
+<p><strong>تاريخ السريان:</strong> 07/12/2026 · <strong>المطوّر:</strong> Adawat Studio · <strong>للتواصل:</strong> <a href="mailto:amertaani@yahoo.com">amertaani@yahoo.com</a></p>
+<p>«الخزنة» (التطبيق) هو خزنة خاصة للملاحظات والصور والفيديوهات والملفات. توضح هذه السياسة ما يفعله التطبيق بمعلوماتك. باختصار: <strong>نحن لا نجمع أي معلومات عنك.</strong> تبقى خزنتك على هاتفك.</p>
+<h2>١. ما الذي نجمعه</h2>
+<p>لا شيء. لا يوجد في التطبيق حسابات ولا خوادم ولا تحليلات ولا تقارير أعطال ولا إعلانات. لا نستطيع رؤية كلمة مرورك أو مفتاح الاسترداد أو أي شيء تخزّنه.</p>
+<h2>٢. ما الذي يُخزَّن على هاتفك</h2>
+<ul><li>الملاحظات والصور والفيديوهات والملفات التي تضيفها، <strong>مشفّرة</strong> بمفاتيح مشتقة من كلمة مرورك (اشتقاق المفاتيح Argon2id، والتشفير XChaCha20-Poly1305 وSQLCipher AES-256).</li></ul>
+<ul><li>سجل صغير يتيح لكلمة مرورك فتح الخزنة، يُحفظ في التخزين الآمن للهاتف (Android Keystore).</li></ul>
+<ul><li>إعدادات العرض (المظهر واللغة) وإعدادات الأمان (مثل خيار «المسح بعد كلمات مرور خاطئة» الاختياري). وتُحفظ أيضًا تفضيلات غير حساسة: هل شاهدت المقدمة، وتاريخ آخر نسخة احتياطية، والموضع الذي وصلت إليه في كل فيديو (وقت فقط، دون أي محتوى).</li></ul>
+<ul><li>العناصر التي تحذفها تبقى مشفّرة في «المحذوفة مؤخرًا» 30 يومًا لتتمكن من استعادتها، ثم تُتلف نهائيًا.  كل ذلك يبقى على هاتفك، ومستثنى عمدًا من النسخ الاحتياطي السحابي لأندرويد ومن النقل بين الأجهزة.  إذا نسيت كلمة المرور ولم يكن لديك مفتاح استرداد، <strong>فلا يمكن استعادة بياناتك</strong>. لا نملك أي وسيلة لإعادة تعيينها. </li></ul>
+<h2>٣. الأذونات</h2>
+<ul><li><strong>الكاميرا والصور والملفات:</strong> لا يملك التطبيق إذن الكاميرا أو التخزين. تختار العناصر بأداة اختيار الصور وأداة اختيار الملفات في أندرويد، أو تلتقط بتطبيق الكاميرا. تُشفَّر العناصر المستوردة وتُمحى النسخة المؤقتة.</li></ul>
+<ul><li><strong>البصمة/الوجه (اختياري):</strong> إذا فعّلت الفتح بالبصمة أو الوجه فإن أندرويد هو من يجري التحقق. لا يستلم التطبيق بيانات بصمتك أو وجهك ولا يخزّنها.</li></ul>
+<ul><li><strong>إذن الإنترنت:</strong> يتطلبه أندرويد ليفتح التطبيق قناة <strong>على هاتفك فقط</strong> (127.0.0.1) لتشغيل فيديوهاتك داخل التطبيق. لا يتصل التطبيق بأي خادم على الإنترنت. (يتصل فقط بـ Google Play، عبر مكتبة الفوترة الخاصة به، لإتمام الشراء.) </li></ul>
+<h2>٤. معلومات ترسلها أنت بنفسك</h2>
+<ul><li><strong>تصدير نسخة احتياطية:</strong> ينشئ ملفًا مشفّرًا بكلمة مرور تختارها ويسلّمه إلى التطبيق الذي تختاره من قائمة المشاركة (مثل Drive أو الملفات). لا نستلمه نحن. احفظ كلمة المرور: بدونها لا يمكن فتح النسخة.</li></ul>
+<ul><li><strong>الحفظ على هذا الهاتف:</strong> إذا اخترته يكتب التطبيق نسخة قابلة للقراءة من العنصر في معرض هاتفك (الصور والفيديوهات) أو التنزيلات (الملفات والملاحظات)، داخل مجلد اسمه «Adawat Vault». تصبح عندها خارج الخزنة: قد تراها تطبيقات أخرى، وقد تنسخها خدمات مثل Google Photos احتياطيًا. ينبّهك التطبيق قبل الحفظ.</li></ul>
+<ul><li><strong>إرسال نسخة:</strong> ينشئ نسخة مؤقتة قابلة للقراءة للتطبيق الذي تختاره. تُزال من الصور بيانات الموقع وتفاصيل الكاميرا. قد يحتفظ ذلك التطبيق بما يستلمه أو يرفعه وفق سياسة خصوصيته، ولا تستطيع الخزنة حمايته بعد ذلك. تُحذف النسخة المؤقتة من هاتفك عند قفل الخزنة. </li></ul>
+<h2>٥. التجربة المجانية والشراء</h2>
+<p>التطبيق مجاني لمدة 14 يومًا، ثم يتيح شراء لمرة واحدة إضافة عناصر جديدة (وتبقى الخزنة قابلة للقراءة والتصدير في الحالتين). يتم الشراء عبر <strong>Google Play</strong> وفق شروطه وسياسة خصوصيته. لا نستلم بيانات الدفع ولا هويتك. يخزّن التطبيق على هاتفك فقط تاريخ بدء التجربة وهل تم الشراء، ويطلب من Google Play تأكيد الشراء عندما تكون متصلًا بالإنترنت.</p>
+<h2>٦. المشاركة مع أطراف ثالثة</h2>
+<p>لا توجد. لا نبيع ولا نؤجّر ولا نشارك معلومات لأننا لا نملك أي معلومات.</p>
+<h2>٧. الأطفال</h2>
+<p>التطبيق غير موجّه للأطفال دون سن ١٣ (أو الحد الأدنى للسن في بلدك).</p>
+<h2>٨. حذف بياناتك</h2>
+<p>كل شيء على هاتفك. احذف العناصر داخل التطبيق، أو استخدم خيار المسح في الإعدادات، أو احذف التطبيق. لا يوجد لدينا ما يُحذف.</p>
+<h2>٩. التغييرات على هذه السياسة</h2>
+<p>إذا تغيّر سلوك التطبيق فسنحدّث هذه الصفحة وتاريخ السريان أعلاه.</p>
+<h2>٩. التواصل</h2>
+<p>للاستفسار: <a href="mailto:amertaani@yahoo.com">amertaani@yahoo.com</a></p>
+  </section>
+</main>
+</body>
+</html>
